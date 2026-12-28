@@ -51,6 +51,14 @@ Também em planilha: [BOM.csv](BOM.csv).
 |---|---|---|---|
 | Filamento ABS | 1 | 1 rolo de 1 kg sobra | [Mercado Livre](https://meli.la/15VtoF8) |
 
+## Ferramenta
+
+Não é peça do gimbal: só para quem ainda não tem uma impressora 3D.
+
+| Item | Qtd. | Observação | Link |
+|---|---|---|---|
+| Impressora 3D Anycubic Kobra S1 | 1 | Opcional. Para imprimir as peças | [Mercado Livre](https://meli.la/1XifKs4) |
+
 ## Gabinete do ESP32-S3
 
 | Item | Qtd. | Observação | Link |
