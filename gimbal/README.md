@@ -10,6 +10,7 @@ Peças para impressão 3D de um gimbal que prende o celular na ponta de um supor
 - [STLs separados](stl)
 - 3MF com todas as peças: [gimbal](3mf/gimbal.3mf?raw=true) e [gabinete do ESP32-S3](3mf/gabinete-esp32s3.3mf?raw=true)
 - [Lista de peças (BOM)](BOM.md) e [planilha](BOM.csv)
+- [Vídeo de como montar, em 24 passos](montagem-passo-a-passo.mp4) ([baixar](montagem-passo-a-passo.mp4?raw=true), 5 min, 10 MB)
 
 ## Meça antes de imprimir
 
@@ -48,7 +49,21 @@ Os 3MF trazem as mesmas peças, já com o número de paredes e o preenchimento s
 | [14_garra_da_haste.stl](stl/14_garra_da_haste.stl) | Garra da haste do holder |
 | [15_tampa_da_garra.stl](stl/15_tampa_da_garra.stl) | Tampa da garra |
 
-## Montagem: pontos de atenção
+## Montagem
+
+O [vídeo de montagem](montagem-passo-a-passo.mp4) mostra os 24 passos. Em cada um aparecem o número do STL, os parafusos e a ferramenta. Os números são os mesmos dos arquivos da tabela acima.
+
+### Ferramentas
+
+- Chave hexagonal de 2,5 mm, para os M3 de cabeça cilíndrica
+- Chave hexagonal de 2 mm, para os M3 × 8 de cabeça escareada
+- Chave hexagonal de 1,5 mm, para os M2
+- Chave Phillips pequena, para os parafusos dos SG90
+- Ferro de solda, para os insertos
+- Alicate de bico, para segurar as porcas
+- Broca de 2,2 mm e um alicate de corte, para a peça de duas pontas do MG996R
+
+### Pontos de atenção
 
 - Coloque os insertos de latão com o ferro de solda a uns 230 °C, sem apertar com força.
 - Centralize os três servos antes de encaixar os braços e o cubo.
