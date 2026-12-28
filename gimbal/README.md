@@ -10,7 +10,7 @@ Peças para impressão 3D de um gimbal que prende o celular na ponta de um supor
 - [STLs separados](stl)
 - 3MF com todas as peças: [gimbal](3mf/gimbal.3mf?raw=true) e [gabinete do ESP32-S3](3mf/gabinete-esp32s3.3mf?raw=true)
 - [Lista de peças (BOM)](BOM.md) e [planilha](BOM.csv)
-- [Vídeo de como montar, em 24 passos](montagem-passo-a-passo.mp4) ([baixar](montagem-passo-a-passo.mp4?raw=true), 5 min, 10 MB)
+- [Vídeo de como montar, em 24 passos](montagem-passo-a-passo.mp4?raw=true) (5 min, 10 MB; baixe para assistir, porque o GitHub não o reproduz na página)
 
 ## Meça antes de imprimir
 
@@ -51,7 +51,7 @@ Os 3MF trazem as mesmas peças, já com o número de paredes e o preenchimento s
 
 ## Montagem
 
-O [vídeo de montagem](montagem-passo-a-passo.mp4) mostra os 24 passos. Em cada um aparecem o número do STL, os parafusos e a ferramenta. Os números são os mesmos dos arquivos da tabela acima.
+O [vídeo de montagem](montagem-passo-a-passo.mp4?raw=true) mostra os 24 passos. Em cada um aparecem o número do STL, os parafusos e a ferramenta. Os números são os mesmos dos arquivos da tabela acima.
 
 ### Ferramentas
 
