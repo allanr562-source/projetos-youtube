@@ -84,3 +84,9 @@ Caixa opcional para a placa, presa em haste de 18 a 32 mm. O encaixe foi desenha
 | [caixa.stl](stl/gabinete-esp32s3/caixa.stl) | Caixa |
 | [tampa.stl](stl/gabinete-esp32s3/tampa.stl) | Tampa |
 | [garra.stl](stl/gabinete-esp32s3/garra.stl) | Garra que prende a caixa na haste do suporte |
+
+## Licença
+
+© 2026 Allan Roberto (Banzeiro Tech). Os arquivos deste repositório estão sob a licença [Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br).
+
+Você pode imprimir, compartilhar e modificar as peças, desde que dê crédito, com o link deste repositório, e indique o que mudou. Não pode usá-las para fins comerciais. O texto completo está em [LICENSE](../LICENSE).
